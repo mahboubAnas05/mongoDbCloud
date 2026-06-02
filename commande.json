@@ -1,0 +1,26 @@
+[
+    {
+        "id" : "1",
+        "user_id" : "2",
+        "produit_id" : "1",
+        "quantite" : "12",
+        "statut" : "confirmé",
+        "date" : "12/03/2024"
+    },
+    {
+        "id" : "2",
+        "user_id" : "3",
+        "produit_id" : "2",
+        "quantite" : "12",
+        "statut" : "en attente",
+        "date" : "10/03/2023"
+    },
+    {
+        "id" : "3",
+        "user_id" : "1",
+        "produit_id" : "3",
+        "quantite" : "2",
+        "statut" : "annulé",
+        "date" : "12/03/2024"
+    }
+]

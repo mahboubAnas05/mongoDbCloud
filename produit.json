@@ -1,0 +1,20 @@
+[
+    {
+        "id" : "1",
+        "nom" : "clavier",
+        "description" : "clavier azerty",
+        "categorie" : "tech"
+    },
+    {
+        "id" : "2",
+        "nom" : "souris",
+        "description" : "souris equipéeavc connecteur USB",
+        "categorie" : "tech"
+    },
+    {
+        "id" : "3",
+        "nom" : "PC",
+        "description" : "PC gamer",
+        "categorie" : "tech"
+    }
+]

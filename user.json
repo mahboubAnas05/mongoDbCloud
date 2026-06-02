@@ -1,0 +1,23 @@
+[
+    {
+        "id" : "1",
+        "nom" : "mahboub",
+        "prenom" : "anas",
+        "email" : "MahboubAnas123@gmail.com",
+        "mot de passe" : "123456789"
+    },
+    {
+        "id" : "2",
+        "nom" : "tazi",
+        "prenom" : "leila",
+        "email" : "TaziLeila123@gmail.com",
+        "mot de passe" : "123456789"
+    },
+    {
+        "id" : "3",
+        "nom" : "rami",
+        "prenom" : "sara",
+        "email" : "RamiSara123@gmail.com",
+        "mot de passe" : "123456789"
+    }
+]
